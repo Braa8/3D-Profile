@@ -14,8 +14,8 @@ const words = [
 const abilities = [
   {
     imgPath: "/images/seo.png",
-    title: "Frontend Development",
-    desc: "Building responsive interfaces and reusable components with React and modern frontend tools.",
+    title: "Full-Stack Web Development",
+    desc: "Building end-to-end web applications with React and Next.js, integrating Firebase services, authentication, and APIs to connect the frontend with application data and functionality.",
   },
   {
     imgPath: "/images/chat.png",
@@ -26,6 +26,11 @@ const abilities = [
     imgPath: "/images/time.png",
     title: "Motion & 3D",
     desc: "Adding purposeful animation and 3D details while keeping usability and performance in mind.",
+  },
+  {
+    imgPath: "/images/code.svg",
+    title: "System Design",
+    desc: "Applying core system-design principles: structuring application components, defining clear API boundaries, organizing data flows, and balancing maintainability with performance as projects grow.",
   },
 ];
 
