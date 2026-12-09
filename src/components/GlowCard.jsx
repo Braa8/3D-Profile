@@ -1,93 +1,111 @@
-import { image } from "framer-motion/client";
-import React, { useState } from "react";
+const projects = [
+  {
+    title: "Seen — Digital Newspaper",
+    category: "Web Application",
+    description:
+      "An Arabic-first digital newspaper focused on a clear editorial experience and readable article layouts.",
+    image: "/images/logo.png",
+    path: "https://seen-newspaper.vercel.app/",
+    tags: ["Next.js", "Editorial UI"],
+  },
+  {
+    title: "Taleb Plus",
+    category: "Web Platform",
+    description:
+      "A student-focused platform bringing useful academic services together in one place.",
+    image: "/images/MainLogo.jpeg",
+    path: "https://taleb-plus.vercel.app/",
+    tags: ["Web App", "Product UI"],
+  },
+  {
+    title: "DME Events",
+    category: "Business Website",
+    description:
+      "A website for an events planning and decoration business, presenting its identity and services.",
+    image: "/images/DME Logo.png",
+    path: "https://danat-almuhyt-events.vercel.app",
+    tags: ["Business Website", "Responsive UI"],
+  },
+  {
+    title: "Scroll Animation",
+    category: "Frontend Experiment",
+    description:
+      "A responsive frontend experiment built around scroll-based visual animation.",
+    image: "/images/scrollimage.png",
+    path: "https://braa8.github.io/Animated-project/",
+    tags: ["HTML", "CSS", "JavaScript"],
+  },
+  {
+    title: "CRUD System",
+    category: "Frontend Project",
+    description:
+      "A lightweight interface for creating, viewing, updating, and deleting records.",
+    image: "/images/crudimage.png",
+    path: "https://braa8.github.io/CRUDS/",
+    tags: ["HTML", "CSS", "JavaScript"],
+  },
+  {
+    title: "CSS Animation",
+    category: "Creative Experiment",
+    description:
+      "A small visual experiment exploring motion and animation using CSS.",
+    image: "/images/flowerimage.png",
+    path: "https://braa8.github.io/CSS-Animation/",
+    tags: ["HTML", "CSS", "Animation"],
+  },
+];
 
-const CardsGrid = () => {
-  const cards = [
-    {
-      title: " Scroll ",
-      description: " this is a responsive project using scroll animations , made by ( HTML , CSS , JS) ",
-      image: "/images/scrollimage.png",
-      path: "https://braa8.github.io/Animated-project/"
-    },
-    {
-      title: " CRUD System ",
-      description: " this system made by ( HTML , CSS , JAVA SCRIPT) ",
-      image: "/images/crudimage.png",
-      path: "https://braa8.github.io/CRUDS/"
-    },
-    {
-      title: " CSS Project ",
-      description: " a simple animation using HTML and CSS ",
-      image: "/images/flowerimage.png",
-      path: "https://braa8.github.io/CSS-Animation/"
-    },
-    {
-      title: " Newspaper ",
-      description: " Modern newspaper , created by Next.js ",
-      image: "/images/logo.png",
-      path: "https://seen-newspaper.vercel.app/"
-    },
-    {
-      title: " DME Company " ,
-      description:" small company for events planning and decoreation " ,
-      image:"/images/DME Logo.png",
-      path: "https://danat-almuhyt-events.vercel.app"
-    },
-    {
-      title: " Taleb-Plus",
-      description: " All in one - students services",
-      image: "/images/MainLogo.jpeg",
-      path: "https://taleb-plus.vercel.app/"
-    }
-  ];
-
-  const [hoveredCardIndex, setHoveredCardIndex] = useState(null);
-  const [lightStyle, setLightStyle] = useState({});
-
-  const handleMouseMove = (e, index) => {
-    const card = e.currentTarget;
-    const rect = card.getBoundingClientRect();
-    const x = e.clientX - rect.left;
-    const y = e.clientY - rect.top;
-
-    if (hoveredCardIndex !== index) setHoveredCardIndex(index);
-
-    setLightStyle({
-      background: `radial-gradient(circle at ${x}px ${y}px, rgba(255,255,255,0.2), transparent 70%)`,
-    });
-  };
-
-  const handleMouseLeave = () => {
-    setHoveredCardIndex(null);
-    setLightStyle({});
-  };
-
+const GlowCard = () => {
   return (
-    <div className="p-4">
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 ">
-        {cards.map((card, index) => (
-          <div
-            key={index}
-            className="relative bg-gray-800 border border-gray-600 rounded-2xl overflow-hidden shadow-md text-white transition duration-300 hover:scale-105"
-            onMouseMove={(e) => handleMouseMove(e, index)}
-            onMouseLeave={handleMouseLeave}
-            style={hoveredCardIndex === index ? lightStyle : {}}
-          >
+    <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
+      {projects.map((project) => (
+        <article
+          key={project.title}
+          className="group relative overflow-hidden rounded-2xl border border-white/10 bg-black-100 transition duration-300 hover:-translate-y-1 hover:border-blue-300/50"
+        >
+          <div className="relative h-52 overflow-hidden bg-black-200">
             <img
-              src={card.image}
-              alt={card.title}
-              className="w-full h-48 object-cover"
+              src={project.image}
+              alt={project.title}
+              loading="lazy"
+              className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
             />
-            <div className="p-4">
-              <h2 className="text-xl font-semibold mb-2">{card.title}</h2>
-              <p className="text-gray-300">{card.description}</p>
-              <a target="_blank" href={card.path} className="mt-4 text-blue-700 hover:text-blue-500 hover:scale-100"> See The Website → </a>
-            </div>
+            <span className="absolute left-4 top-4 rounded-full border border-white/15 bg-black/70 px-3 py-1 text-xs text-white-50 backdrop-blur">
+              {project.category}
+            </span>
           </div>
-        ))}
-      </div>
+
+          <div className="flex min-h-56 flex-col p-5">
+            <h3 className="text-xl font-semibold text-white">{project.title}</h3>
+            <p className="mt-3 flex-1 leading-relaxed text-sm text-gray-300">
+              {project.description}
+            </p>
+
+            <div className="mt-5 flex flex-wrap gap-2">
+              {project.tags.map((tag) => (
+                <span
+                  key={tag}
+                  className="rounded-md bg-white/5 px-2.5 py-1 text-xs text-white-50"
+                >
+                  {tag}
+                </span>
+              ))}
+            </div>
+
+            <a
+              href={project.path}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-flex w-fit items-center gap-2 text-sm font-medium text-blue-300 transition hover:text-white"
+              aria-label={`Open ${project.title} in a new tab`}
+            >
+              View live project <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      ))}
     </div>
   );
 };
 
-export default CardsGrid;
+export default GlowCard;

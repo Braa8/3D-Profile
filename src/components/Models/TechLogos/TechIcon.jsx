@@ -1,28 +1,28 @@
-import React, { useEffect } from 'react'
-import { Environment, Float, OrbitControls, useGLTF } from '@react-three/drei';
-import { Canvas } from '@react-three/fiber';
-import * as THREE from 'three';
-  const TechIcon = ({model}) => {
+import { useEffect } from "react";
+import { Environment, Float, OrbitControls, useGLTF } from "@react-three/drei";
+import { Canvas } from "@react-three/fiber";
+import * as THREE from "three";
+
+const TechIcon = ({ model }) => {
   const scene = useGLTF(model.modelPath);
 
   useEffect(() => {
-    if (model.name === 'Interactive Developer'){
+    if (model.name === "Three.js") {
       scene.scene.traverse((child) => {
-        if(child.isMesh && child.name === 'Objact_5') {
-          child.material = new THREE.MeshStandardMaterial({color : 'white'})
+        if (child.isMesh && child.name === "Objact_5") {
+          child.material = new THREE.MeshStandardMaterial({ color: "white" });
         }
-      })
+      });
     }
-  })
+  }, [model.name, scene.scene]);
+
   return (
     <div>
       <Canvas>
         <ambientLight intensity={0.3} />
-        <directionalLight position={[5,5,5]} intensity={1} />
-        <Environment preset='city' />
-
-        <OrbitControls enableZoom = {false} />
-
+        <directionalLight position={[5, 5, 5]} intensity={1} />
+        <Environment preset="city" />
+        <OrbitControls enableZoom={false} />
         <Float speed={5.5} rotationIntensity={0.5} floatIntensity={0.9}>
           <group scale={model.scale} rotation={model.rotation}>
             <primitive object={scene.scene} />
@@ -30,7 +30,7 @@ import * as THREE from 'three';
         </Float>
       </Canvas>
     </div>
-  )
-}
+  );
+};
 
-export default TechIcon ;
+export default TechIcon;

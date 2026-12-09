@@ -1,16 +1,51 @@
-<<<<<<< HEAD
-# React + Vite
+# Braa Al-Shoumary — 3D Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio built with React, Vite, Tailwind CSS, GSAP, Framer Motion, Three.js, and React Three Fiber. The experience combines a 3D room scene with a responsive presentation of selected web projects, skills, and contact details.
 
-Currently, two official plugins are available:
+## Live portfolio
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Website: https://ba-port.vercel.app/
+- GitHub: https://github.com/Braa8
+- LinkedIn: https://www.linkedin.com/in/braa-alshoumary/
 
-## Expanding the ESLint configuration
+## Tech stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# 3D-Profile
->>>>>>> 2ba16dec7b79a259292a9fdebbc55cc52c67369f
+- React 19 and Vite
+- Tailwind CSS 4
+- Three.js and React Three Fiber
+- GSAP and Framer Motion
+- React Icons
+
+## Getting started
+
+Requirements: Node.js 20 or newer and npm.
+
+```bash
+npm install
+npm run dev
+```
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run lint` | Run ESLint |
+| `npm run build` | Create the production build |
+| `npm run preview` | Preview the production build locally |
+
+## Project structure
+
+```text
+src/
+  components/   Reusable UI and 3D scene components
+  constants/    Navigation, content, and 3D model configuration
+  sections/     Hero, capabilities, projects, about, skills, and contact
+public/
+  images/       Portfolio imagery and icons
+  models/       GLB assets used by the 3D scene
+```
+
+## Contact
+
+For freelance projects, remote opportunities, or collaboration inquiries, use the contact section on the portfolio website.
