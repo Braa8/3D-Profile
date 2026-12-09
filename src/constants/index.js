@@ -15,17 +15,17 @@ const abilities = [
   {
     imgPath: "/images/seo.png",
     title: "Frontend Development",
-    desc: "Building responsive interfaces and reusable components with modern React-based tools.",
+    desc: "Building responsive interfaces and reusable components with React and modern frontend tools.",
   },
   {
     imgPath: "/images/chat.png",
-    title: "User-focused Interfaces",
-    desc: "Turning product requirements into clear layouts, intuitive flows, and accessible interactions.",
+    title: "Product-minded UI",
+    desc: "Turning requirements into clear layouts, intuitive user flows, and accessible interactions.",
   },
   {
     imgPath: "/images/time.png",
-    title: "Interactive Experiences",
-    desc: "Adding purposeful motion and 3D elements without losing usability or performance.",
+    title: "Motion & 3D",
+    desc: "Adding purposeful animation and 3D details while keeping usability and performance in mind.",
   },
 ];
 
@@ -37,7 +37,7 @@ const techStackIcons = [
     rotation: [0, 0, 0],
   },
   {
-    name: "JavaScript",
+    name: "Node.js",
     modelPath: "/models/node-transformed.glb",
     scale: 5,
     rotation: [0, -Math.PI / 2, 0],
@@ -56,31 +56,4 @@ const techStackIcons = [
   },
 ];
 
-const techStackImgs = [
-  { name: "React / Next.js", imgPath: "/images/logos/react.png" },
-  { name: "Three.js", imgPath: "/images/logos/three.png" },
-];
-
-const logoIconsList = [];
-const counterItems = [];
-const expCards = [];
-const expLogos = [];
-const testimonials = [];
-const socialImgs = [
-  { name: "github", url: "https://github.com/Braa8", imgPath: "/images/logos/github.png" },
-  { name: "linkedin", url: "https://www.linkedin.com/in/braa-alshoumary/", imgPath: "/images/linkedin.png" },
-];
-
-export {
-  words,
-  abilities,
-  logoIconsList,
-  counterItems,
-  expCards,
-  expLogos,
-  testimonials,
-  socialImgs,
-  techStackIcons,
-  techStackImgs,
-  navLinks,
-};
+export { words, abilities, techStackIcons, navLinks };
