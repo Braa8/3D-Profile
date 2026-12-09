@@ -60,8 +60,8 @@ const Hero = () => {
                 PostgreSQL.
               </p>
 
-              <details className="group mt-3 max-w-xl md:hidden">
-                <summary className="flex w-fit cursor-pointer list-none items-center gap-2 py-2 text-sm font-medium text-blue-300 transition hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-300 [&::-webkit-details-marker]:hidden">
+              <details className="group relative z-30 mt-3 w-full max-w-lg pointer-events-auto md:hidden">
+                <summary className="pointer-events-auto flex w-fit cursor-pointer list-none items-center gap-2 py-2 text-sm font-medium text-blue-300 transition hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-300 [&::-webkit-details-marker]:hidden">
                   <span>Read more</span>
                   <span
                     aria-hidden="true"
@@ -70,7 +70,7 @@ const Hero = () => {
                     ⌄
                   </span>
                 </summary>
-                <p className="mt-2 text-sm leading-7 text-white-50">
+                <p className="pointer-events-auto mt-2 w-full max-w-lg break-words text-sm leading-7 text-white-50">
                   I’m Braa, a web and mobile developer with 3+ years of freelance
                   experience. I build full-stack web applications with React,
                   Next.js, and Firebase, develop Android apps with Flutter, and
