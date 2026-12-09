@@ -21,9 +21,9 @@ const NavBar = () => {
           </ul>
         </nav>
 
-        <nav className="mobile flex sm:hidden items-center gap-3" aria-label="Mobile navigation">
-          <a href="#projects" className="text-white-50 text-sm">Projects</a>
-          <a href="#about" className="text-white-50 text-sm">About</a>
+        <nav className="mobile flex items-center gap-3 lg:hidden" aria-label="Mobile navigation">
+          <a href="#projects" className="text-white-50 text-xs sm:text-sm">Projects</a>
+          <a href="#about" className="text-white-50 text-xs sm:text-sm">About</a>
         </nav>
 
         <a href="#contact" className="contact-btn group shrink-0">
