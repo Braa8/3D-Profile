@@ -52,10 +52,11 @@ const Hero = () => {
               </h1>
               <h1>for the real world.</h1>
               <p className="text-white-50 md:text-xl relative z-10 pointer-events-none max-w-xl leading-relaxed">
-                I’m Braa, a frontend-focused developer from Syria. I build
-                responsive web experiences with React and Next.js, with a
-                particular interest in thoughtful interfaces and interactive
-                3D.
+                I’m Braa, a web and mobile developer with 3+ years of freelance
+                experience. I build full-stack web applications with React,
+                Next.js, and Firebase, develop Android apps with Flutter, and
+                am expanding my backend skills with Node.js, NestJS, and
+                PostgreSQL.
               </p>
             </div>
             <Button />
