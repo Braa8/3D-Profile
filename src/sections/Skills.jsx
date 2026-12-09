@@ -6,9 +6,16 @@ const coreSkills = [
   "React",
   "Next.js",
   "JavaScript",
+  "TypeScript",
   "HTML5",
   "CSS3",
   "Tailwind CSS",
+  "Firebase",
+  "Flutter",
+  "Dart",
+  "Node.js",
+  "NestJS",
+  "PostgreSQL",
   "Three.js",
   "GSAP",
   "Framer Motion",
@@ -23,7 +30,7 @@ const Skills = () => {
       <div className="h-full w-full md:px-10">
         <TitleHeader
           title="Tools & Technologies"
-          sub="The tools I use to build for the web"
+          sub="Web, mobile, and backend technologies I work with"
         />
 
         <div className="tech-grid">
@@ -54,6 +61,10 @@ const Skills = () => {
             </span>
           ))}
         </div>
+        <p className="mx-auto mt-5 max-w-3xl text-center text-sm text-white/45">
+          Backend development: junior-level experience with Node.js, NestJS,
+          and PostgreSQL.
+        </p>
       </div>
     </section>
   );
