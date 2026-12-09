@@ -15,7 +15,7 @@ const Card = () => {
         </p>
       </div>
 
-      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 md:grid-cols-3">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
         {abilities.map(({ imgPath, title, desc }) => (
           <article
             key={title}
